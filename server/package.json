@@ -1,0 +1,39 @@
+{
+  "name": "afyahakiki-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AfyaHakiki application tier (Node.js/Express REST API) and data tier (MongoDB models, seed, checks)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "db:ping": "node src/scripts/ping.js",
+    "db:seed": "node src/seed/seed.js",
+    "db:check": "node src/scripts/check.js",
+    "api:smoke": "node src/scripts/smoke.js",
+    "api:security": "node src/scripts/security-check.js",
+    "demo:forge": "node src/scripts/forge-qr.js",
+    "test:integration": "node --import tsx --test tests/live-integration.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.6"
+  },
+  "main": "src/server.js",
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0",
+    "newman": "^6.2.3",
+    "tsx": "^4.23.15"
+  }
+}

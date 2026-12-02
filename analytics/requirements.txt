@@ -1,0 +1,5 @@
+# AfyaHakiki analytics tier (Python/Flask). Install with: pip install -r requirements.txt
+flask>=3.1,<4
+pymongo>=4.10,<5
+python-dotenv>=1.0,<2
+waitress>=3.0.2,<4
